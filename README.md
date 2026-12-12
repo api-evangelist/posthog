@@ -374,7 +374,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Posthog Agentic Access](https://apis.io/agentic-access/posthog/posthog-agentic-access/)
 
-#### JSON Schema (1769)
+#### JSON Schema (1881)
 
 The data models the API reads and writes.
 
@@ -403,7 +403,7 @@ The data models the API reads and writes.
 - [ActorsQueryResponse](https://apis.io/schemas/posthog/posthog-actorsqueryresponse/)
 - [AddSnapshotsInput](https://apis.io/schemas/posthog/posthog-addsnapshotsinput/)
 - [AddSnapshotsResult](https://apis.io/schemas/posthog/posthog-addsnapshotsresult/)
-- …and 1744 more published on APIs.io
+- …and 1856 more published on APIs.io
 
 #### JSON Structure (1)
 
